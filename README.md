@@ -5,7 +5,6 @@ A classic **Simon Says memory game** built with HTML, CSS, and JavaScript. Watch
 ## 🔗 Links
 
 - **Live Demo:** [Play Simon Says](https://simonsaysio.vercel.app/)
-- **GitHub Repository:** [simonsays.io](https://github.com/VanshhhOnGH/simonsays.io)
 
 ## ✨ Features
 
